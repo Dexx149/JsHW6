@@ -1,0 +1,17 @@
+{
+  "name": "cypress-test",
+  "version": "1.0.0",
+  "description": "first tests with Cypress",
+  "main": "index.js",
+  "scripts": {
+    "test:laptop:chrome:headed": "cypress run --headed --browser chrome",
+    "test:laptop:chrome:headless": "cypress run --browser chrome",
+    "test:mobile:chrome:headed": "cypress run --headed --browser chrome --config-file cypress.config.mobile.js",
+    "test:mobile:chrome:headless": "cypress run --browser chrome --config-file cypress.config.mobile.js"
+  },
+  "author": "OM",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.10.0"
+  }
+}
